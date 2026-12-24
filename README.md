@@ -14,8 +14,8 @@ Add screenshots of your actual AuthFlow interface to a `screenshots/` folder whe
 
 ## Live demo and product
 
+- **Live demo:** https://illustrious-tulumba-a015ff.netlify.app
 - **Product page:** https://kreato.co.in/spacecraftstudio/d516d3b2-fdd3-4b79-9e60-bc9eeb5af5be
-- **Live demo:** Add your Netlify URL here if you want to share it publicly.
 
 ## Included screens
 
